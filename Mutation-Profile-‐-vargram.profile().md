@@ -7,7 +7,7 @@ A mutation profile, consisting of rows of bar plots where the x-axis corresponds
 
 ## 〽️ Class vargram()
 The data for the mutation profile is specified upon the creation of a `vargram` instance. When providing sequence files, three arguments are necessary: `seq` (`str`), `ref` (`str`), and `gene` (`str`), which has the following expected values:
-1. The path of the single FASTA (extensions may be `.fa` or `.fasta`) file of sequences is provided through `seq`. Alternatively, a directory of FASTA files may be provided. In which case, each separate FASTA file is treated as its own batch or stack. VARGRAM will sorted the filenames and plot them accordingly.
+1. The path of the single FASTA (extensions may be `.fa` or `.fasta`) file of sequences is provided through `seq`. Alternatively, a directory of FASTA files may be provided. In which case, each separate FASTA file is treated as its own batch or stack. VARGRAM will sort the filenames and plot them accordingly.
 2. The path of the reference sequence is provided through `ref`. Alternatively, the name or shortcut of a [Nextclade dataset](https://docs.nextstrain.org/projects/nextclade/en/stable/user/datasets.html) may be provided instead. When this is provided instead, the `gene` argument won't be necessary. To get a list of available datasets, run `nextclade dataset list`. Note that the official name is on the first column, not on the attribute column.
 3. The path of the genome annotation file is provided through `gene`. The file must follow [GFF3 format](https://docs.nextstrain.org/projects/nextclade/en/stable/user/input-files/03-genome-annotation.html).
 
@@ -20,7 +20,7 @@ Alternatively, a CSV file path or pandas.DataFrame may be provided instead throu
 ```
 vg = vargram(data='path/to/mydata.csv')
 ```
-When this is the case, you must provide what the `x` and `group` columns are (see [`vargram.profile()`](#vargram.profile())). If however, the provided file path is already a, [Nextclade analysis output](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files/04-results-tsv.html), simply set `nextclade` (`bool`) to `True` and VARGRAM will know which columns to consider:
+When this is the case, you must provide what the `x` and `group` columns are (see [`vargram.profile()`](#vargram.profile())). If, however, the provided file path is already a [Nextclade analysis output](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files/04-results-tsv.html), simply set `nextclade` (`bool`) to `True` and VARGRAM will know which columns to consider:
 ```
 vg = vargram(data='path/to/my_nextclade_output.csv', nextclade=True)
 ```
