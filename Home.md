@@ -2,9 +2,9 @@
 
 ***
 
-🧬 VARGRAM is a Python visualization tool for genomic surveillance. Built on [Matplotlib](https://matplotlib.org/) and [Pandas](https://pandas.pydata.org/) and additionally empowered by [Nextclade](https://clades.nextstrain.org/), VARGRAM is meant to make generating insightful figures easy. With the latest update, VARGRAM can generate publication-ready mutation profiles from raw sequence files. We plan on adding more plots and features in the coming months.
+🧬 VARGRAM is a Python visualization tool for genomic surveillance. Built on [Matplotlib](https://matplotlib.org/) and [Pandas](https://pandas.pydata.org/) and additionally empowered by [Nextclade](https://clades.nextstrain.org/), VARGRAM is meant to make generating insightful figures easy. With the latest update, VARGRAM can generate publication-ready mutation profiles from raw sequence files. As VARGRAM relies on Nextclade for mutation calling, profiles can be created for any viral pathogen.
 
-Feel free to request a ✨feature or flag a 🐞bug by [submitting an issue](https://github.com/pgcbioinfo/vargram/issues).
+We plan on adding more plots and features in the coming months. Feel free to request a ✨feature or flag a 🐞bug by [submitting an issue](https://github.com/pgcbioinfo/vargram/issues).
 
 ### ⚙️ API
 
