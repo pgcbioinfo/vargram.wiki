@@ -1,3 +1,6 @@
+⚠️ NOTE: This wiki is no longer maintained. Go to [the VARGRAM documentation website](https://pgcbioinfo.github.io/vargram/) for installation instructions and tutorials.
+
+
 A mutation profile, consisting of rows of bar plots where the x-axis corresponds to mutations and the y-axis corresponds to (normalized) counts, can be generated using the plot method `vargram.profile()`.
 
 ***
