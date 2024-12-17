@@ -1,4 +1,4 @@
-⚠️ NOTE: This wiki provides information for VARGRAM version `0.1.0b1`.
+⚠️ NOTE: This wiki is no longer maintained. Go to [the VARGRAM documentation website](https://pgcbioinfo.github.io/vargram/) for installation instructions and tutorials.
 
 ***
 
