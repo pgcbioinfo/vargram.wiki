@@ -1,3 +1,5 @@
+⚠️ NOTE: This wiki is no longer maintained. Go to [the VARGRAM documentation website](https://pgcbioinfo.github.io/vargram/) for installation instructions and tutorials.
+
 ## 🧬 Installing VARGRAM
 
 Make sure that you have 🐍Python version ≥ 3.11 installed. Navigate to your terminal emulator (Terminal on Mac and Command Prompt on Windows) and determine the current version on the command line by entering `python --version`. If you do not have Python installed, you may [download Python with Anaconda](https://anaconda.com/download). 
